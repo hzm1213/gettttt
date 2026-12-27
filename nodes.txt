@@ -1,51 +1,50 @@
-trojan://mtM3krsnxV4Cp2kCdj%2BIwQ%3D%3D@35.183.68.157:12233?type=tcp&security=tls&sni=y.wqxyxurkt.xyz&fp=randomized#🇨🇦 CA 04 L1
-trojan://NozZfGkoo10c6sjSYSjHIw%3D%3D@43.207.138.180:12618?type=tcp&security=tls&sni=7.wscnmfsg.xyz&fp=randomized#🇯🇵 JP 04 L0
+trojan://oMyIr124hdNTe2Rcvm%2FYpA%3D%3D@35.183.68.157:12194?type=tcp&security=tls&sni=y.wqxyxurkt.xyz&fp=randomized#🇨🇦 CA 04 L0
+trojan://zrgN19M0UwfDBf6G7QYTBQ%3D%3D@43.207.138.180:12463?type=tcp&security=tls&sni=7.wscnmfsg.xyz&fp=randomized#🇯🇵 JP 04 L0
 ss://YWVzLTI1Ni1nY206Vk1DY3VSR1Foc0VIM0J0d0AxMDMuMTE1LjE4LjE3ODo4Mzg4#Japan
 ss://YWVzLTI1Ni1nY206QVdNZVVicE1tQXMyQDE5NS4xMzMuMTkzLjEwNjo4Mzg4#Germany
 ss://YWVzLTI1Ni1nY206c0ZSNzZNbFRzZzMxdkgyekAxOTIuMTI0LjE3NS4xNTA6ODM4OA#France
 ss://YWVzLTI1Ni1nY206bm9rVFVZWlJkdmpXVTl0WEAxMzIuMjQzLjI1MC40ODo4Mzg4#Netherlands%E2%80%8C
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206ZXBLTDN4anNic29kdVN5N1NSckRRdz09@54.169.190.254:12437#🇸🇬 SG 04 L0
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206ZWVNcVJiMm9pWHNhRHN2WUU2REhCZz09@52.24.12.169:12404#🇺🇸 US 07 L0
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206a0kzNzNicVBFVFl2VCtacnR5QnFXUT09@54.202.14.188:12333#🇺🇸 US 08 L0
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206VHVWWDQ0TCtwbXBJbFBBblROdlh2Zz09@35.95.99.10:12292#🇺🇸 US 09 L0
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UDNtcHhabGl1d0hxTnorQ2FZU2VmQT09@18.206.181.204:12990#🇺🇸 US 13 L0
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206YXZqWHN5RWtwZlNOM1ZqQjAxNXNaQT09@32.202.110.205:12383#🇺🇸 US 14 L0
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206WVAxYWhoZVlxVHJhbWJ2NHF4TytQdz09@18.222.182.107:12557#🇺🇸 US 15 L0
-hy2://4asmtG2KIC1Cht8H6zIMUg%3D%3D@35.183.47.11:12680?security=tls&obfs=salamander&obfs-password=ktWUgnUyyZdt&sni=9.wscnmfsg.xyz#🇨🇦 CA 01 L2
-hy2://5ya4lbGhwsvbsQECicC82w%3D%3D@3.97.14.175:12074?security=tls&obfs=salamander&obfs-password=mcsKuSp3OyNH&sni=9.wscnmfsg.xyz#🇨🇦 CA 02 L2
-hy2://VitN28sAL0%2FU7ZvgcFoOWg%3D%3D@3.97.10.120:12388?security=tls&obfs=salamander&obfs-password=cAZPDau5ChGF&sni=z.wqxyxurkt.xyz#🇨🇦 CA 03 L1
-hy2://ip0dAe8vk7%2Fxn%2BoZjeQGXA%3D%3D@3.77.234.175:12353?security=tls&obfs=salamander&obfs-password=Hg4CP0fwk8lG&sni=7.wscnmfsg.xyz#🇩🇪 DE 01 L2
-hy2://0zHGCrid3FqDlPyfkizaVw%3D%3D@63.181.36.96:12665?security=tls&obfs=salamander&obfs-password=sJsFthDf3JCw&sni=7.wscnmfsg.xyz#🇩🇪 DE 02 L1
-hy2://ae10wolRxJ3DME5KRrwfng%3D%3D@52.59.240.13:12570?security=tls&obfs=salamander&obfs-password=wtgz7XKOyQxK&sni=9.wscnmfsg.xyz#🇩🇪 DE 03 L2
-hy2://QICU0BKkPrG%2BeQxE%2BG%2Bs3Q%3D%3D@63.189.189.3:12189?security=tls&obfs=salamander&obfs-password=oaLKz-ndy4hC&sni=8.wscnmfsg.xyz#🇩🇪 DE 04 L2
-hy2://fp9VDuHbjm0%2FSDsBKrg12A%3D%3D@78.232.50.230:12646?security=tls&obfs=salamander&obfs-password=YUM_WAX7c6z9&sni=7.wscnmfsg.xyz#🇫🇷 FR 01 L2 X
-hy2://Pu7JiUyZqi%2FA2jBV4ptwnQ%3D%3D@78.232.37.46:12595?security=tls&obfs=salamander&obfs-password=onm9cau19UzT&sni=8.wscnmfsg.xyz#🇫🇷 FR 02 L1 X
-hy2://chr1lkO9IB7bEU1eOGZ6Qw%3D%3D@51.15.211.239:12376?security=tls&obfs=salamander&obfs-password=B4A_qHUE6GM_&sni=8.wscnmfsg.xyz#🇫🇷 FR 03 L2 X
-hy2://9G1xMIhi7LpjGhLW%2FiOMhg%3D%3D@18.171.161.80:12252?security=tls&obfs=salamander&obfs-password=926ZkwxhnlAO&sni=8.wscnmfsg.xyz#🇬🇧 GB 01 L0
-hy2://fmeyzY2nSaaZ1CF%2BU6OceA%3D%3D@13.40.133.151:12838?security=tls&obfs=salamander&obfs-password=RmfgTl7r_MrR&sni=8.wscnmfsg.xyz#🇬🇧 GB 02 L1
-hy2://S2KgtgO2sqjO5qSFzXOnAw%3D%3D@35.176.190.65:12092?security=tls&obfs=salamander&obfs-password=zRtfQrcGnYH6&sni=z.wqxyxurkt.xyz#🇬🇧 GB 03 L1
-hy2://9PT3VvgIqoVLrqn2%2FRftpw%3D%3D@35.179.166.161:12124?security=tls&obfs=salamander&obfs-password=qIiI1jfkiQZ2&sni=z.wqxyxurkt.xyz#🇬🇧 GB 04 L1
-hy2://j2SqscyxgCa9Tt2M415AXg%3D%3D@54.95.95.49:12902?security=tls&obfs=salamander&obfs-password=aelVg5Z2LSKT&sni=9.wscnmfsg.xyz#🇯🇵 JP 01 L1
-hy2://CxkNDZjFdiQ51hsjMEVdYw%3D%3D@3.112.191.77:12437?security=tls&obfs=salamander&obfs-password=aN4AcnJ3Vxrx&sni=7.wscnmfsg.xyz#🇯🇵 JP 02 L2
-hy2://uizqMrCx8VPf5k0q1wCOug%3D%3D@3.112.4.140:12377?security=tls&obfs=salamander&obfs-password=O_OyU5STT5bS&sni=8.wscnmfsg.xyz#🇯🇵 JP 03 L1
-hy2://5oTropjy7WOfGLvtbjxBQA%3D%3D@43.203.242.157:12853?security=tls&obfs=salamander&obfs-password=92NC011rwpt1&sni=7.wscnmfsg.xyz#🇰🇷 KR 01 L0
-hy2://a%2BvZ%2BYeAAyDVeMIkU7lCxg%3D%3D@3.35.48.231:12976?security=tls&obfs=salamander&obfs-password=gea2Z6a72HhJ&sni=7.wscnmfsg.xyz#🇰🇷 KR 02 L0
-hy2://JtzZFqmjjtL%2FFKdzOcRn%2FA%3D%3D@51.15.109.220:12649?security=tls&obfs=salamander&obfs-password=isBZ9Z9rb4im&sni=8.wscnmfsg.xyz#🇳🇱 NL 01 L0 X
-hy2://Df3q8bUWz6MyTCeh0AhKOg%3D%3D@51.15.110.239:12563?security=tls&obfs=salamander&obfs-password=luuqB65TwOwz&sni=9.wscnmfsg.xyz#🇳🇱 NL 02 L2 X
-hy2://0sqQlcwZWT0Koc4fiq0%2F0g%3D%3D@151.115.59.244:12764?security=tls&obfs=salamander&obfs-password=BWxxI4K1DHQv&sni=z.wqxyxurkt.xyz#🇵🇱 PL 01 L1
-hy2://sQgLL1dMXrxg2VACrPVHKw%3D%3D@151.115.50.174:12939?security=tls&obfs=salamander&obfs-password=V4_DNpx44LNX&sni=z.wqxyxurkt.xyz#🇵🇱 PL 02 L2
-hy2://X6mU1P05kZTZkAgwzr5uxw%3D%3D@151.115.85.157:12473?security=tls&obfs=salamander&obfs-password=nWDLLAvkDQrQ&sni=x.wqxyxurkt.xyz#🇵🇱 PL 03 L1
-hy2://HR9jci%2BuNwdjbn369%2Br16A%3D%3D@151.115.38.10:12704?security=tls&obfs=salamander&obfs-password=N_GTiMZpp4ZL&sni=x.wqxyxurkt.xyz#🇵🇱 PL 04 L2
-hy2://h3hrW%2FdMnLizJfDiC6UPKg%3D%3D@151.115.20.40:12082?security=tls&obfs=salamander&obfs-password=w59P801wvIi5&sni=x.wqxyxurkt.xyz#🇵🇱 PL 05 L1
-hy2://VkZXIaGFH6QBoqe7Pfp3eA%3D%3D@18.139.227.202:12722?security=tls&obfs=salamander&obfs-password=s_ZH_JuX3HqC&sni=9.wscnmfsg.xyz#🇸🇬 SG 01 L0
-hy2://bG0T3JgEIUcePpFPLLyGew%3D%3D@54.251.146.111:12379?security=tls&obfs=salamander&obfs-password=bvADd_O1WpkT&sni=8.wscnmfsg.xyz#🇸🇬 SG 02 L0
-hy2://zlkzh5r0lv4IKDiHyrmsaA%3D%3D@18.141.224.170:12367?security=tls&obfs=salamander&obfs-password=0xncV56O574G&sni=8.wscnmfsg.xyz#🇸🇬 SG 03 L0
-hy2://a6%2FrLMCYF4cRA2ptKxPitA%3D%3D@3.87.254.111:12312?security=tls&obfs=salamander&obfs-password=qeoGCn1rsskH&sni=7.wscnmfsg.xyz#🇺🇸 US 01 L2
-hy2://48UM%2BuusRDOmjuyiVtz8OA%3D%3D@34.226.216.246:12983?security=tls&obfs=salamander&obfs-password=4w_OvlYEaIu9&sni=7.wscnmfsg.xyz#🇺🇸 US 02 L2
-hy2://R2fsZrVRvsKZ289nRRPcYw%3D%3D@54.90.141.252:12351?security=tls&obfs=salamander&obfs-password=utzk1vxYIftu&sni=8.wscnmfsg.xyz#🇺🇸 US 03 L1
-hy2://lc%2FCOzqgUbqsbvNjjxvrJA%3D%3D@54.209.2.87:12071?security=tls&obfs=salamander&obfs-password=irB7uwbxQPj9&sni=9.wscnmfsg.xyz#🇺🇸 US 04 L2
-hy2://iZ7tu7LqFsb5vHckJngXkw%3D%3D@18.118.93.209:12105?security=tls&obfs=salamander&obfs-password=fLMc40eJHx77&sni=9.wscnmfsg.xyz#🇺🇸 US 05 L1
-hy2://baEePOcKtvvgBDjxE4H7cQ%3D%3D@35.165.127.177:12312?security=tls&obfs=salamander&obfs-password=tt5nCXYZWzy3&sni=8.wscnmfsg.xyz#🇺🇸 US 06 L1
-hy2://kLyc%2FUxrBd0lhjv1HUo8qw%3D%3D@34.204.93.82:12602?security=tls&obfs=salamander&obfs-password=Y-gB9s3YQ5PR&sni=z.wqxyxurkt.xyz#🇺🇸 US 10 L1
-hy2://sFC6ZK%2Fp9Xxc8GC09e3C1w%3D%3D@44.244.38.89:12385?security=tls&obfs=salamander&obfs-password=ZTtgZ4WlIpeF&sni=z.wqxyxurkt.xyz#🇺🇸 US 11 L1
-hy2://AlPCVKkbaDVNYa%2FfOv9CXg%3D%3D@54.200.177.244:12345?security=tls&obfs=salamander&obfs-password=_3jbHowGDohb&sni=z.wqxyxurkt.xyz#🇺🇸 US 12 L2
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206aGhiSHFhTmVGUi9PdWV4NjlPaGQrdz09@54.169.190.254:12836#🇸🇬 SG 04 L0
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206V2pEekN6MEh1aDY0ZkdNWmdPbCt4UT09@35.95.99.10:12563#🇺🇸 US 07 L0
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206U3ZuR1oxS1FqcTl4NHFiMXpNc0RZZz09@52.24.12.169:12363#🇺🇸 US 08 L0
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206NDN6R2xIM3ZFaklKdTErc1FZZ2dHZz09@54.202.14.188:12348#🇺🇸 US 09 L0
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206TUZ5czBkZ3V0RmVhOFV4VWs3ancwQT09@18.206.181.204:12520#🇺🇸 US 13 L0
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206TU11THgybzUvVXFQSHBiNVFJZVFWZz09@32.202.110.205:12911#🇺🇸 US 14 L1
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206SFRIR0pGUkpmbzNJdXA5Z2d4RWludz09@18.222.182.107:12058#🇺🇸 US 15 L2
+hy2://BxkBCS67NhSH0dRZeImaew%3D%3D@35.183.47.11:12202?security=tls&obfs=salamander&obfs-password=JSdLUEJhNIyh&sni=9.wscnmfsg.xyz#🇨🇦 CA 01 L1
+hy2://1CvkVzCfhJ0VwYYPklWneQ%3D%3D@3.97.14.175:12761?security=tls&obfs=salamander&obfs-password=KMNTkt6d93ff&sni=9.wscnmfsg.xyz#🇨🇦 CA 02 L2
+hy2://yS6UeaUNIuFV7sg6Gwm4qg%3D%3D@3.97.10.120:12157?security=tls&obfs=salamander&obfs-password=hJnI_BTCObm0&sni=z.wqxyxurkt.xyz#🇨🇦 CA 03 L1
+hy2://ozI5YM5BhLfGGlWaexSUtg%3D%3D@3.77.234.175:12535?security=tls&obfs=salamander&obfs-password=CIotTYZGV-rl&sni=7.wscnmfsg.xyz#🇩🇪 DE 01 L1
+hy2://s%2Bz57z3SUiB1cQGmqq6HWA%3D%3D@63.181.36.96:12114?security=tls&obfs=salamander&obfs-password=KdAUCLUIhliX&sni=7.wscnmfsg.xyz#🇩🇪 DE 02 L0
+hy2://KulECwXKAc%2F80%2BgbOhH43A%3D%3D@52.59.240.13:12028?security=tls&obfs=salamander&obfs-password=CVlsJtyWNO81&sni=9.wscnmfsg.xyz#🇩🇪 DE 03 L0
+hy2://gaaDTey1Kv8pzrCxyGkUsw%3D%3D@63.189.189.3:12314?security=tls&obfs=salamander&obfs-password=ViguEBjJuYQw&sni=8.wscnmfsg.xyz#🇩🇪 DE 04 L1
+hy2://tmhVnTEaeU7ZxdzkvVPKmg%3D%3D@78.232.37.46:12928?security=tls&obfs=salamander&obfs-password=kMjI8clCBURI&sni=8.wscnmfsg.xyz#🇫🇷 FR 01 L2 X
+hy2://HMOi309CEmGcWAcJwOQxSA%3D%3D@51.15.211.239:12283?security=tls&obfs=salamander&obfs-password=Fh5IbmfAqQaN&sni=8.wscnmfsg.xyz#🇫🇷 FR 02 L2 X
+hy2://p6B3Tf3M1PJOm%2FLYeRncjQ%3D%3D@18.171.161.80:12648?security=tls&obfs=salamander&obfs-password=BRwxVJ_IhZRR&sni=8.wscnmfsg.xyz#🇬🇧 GB 01 L2
+hy2://hCdVULDnsx2eal99TM520Q%3D%3D@13.40.133.151:12070?security=tls&obfs=salamander&obfs-password=0bpEn_a0P9VM&sni=8.wscnmfsg.xyz#🇬🇧 GB 02 L2
+hy2://OuUFaW8Q%2FIvl4t3fEgUmqA%3D%3D@35.179.166.161:12597?security=tls&obfs=salamander&obfs-password=mCjCZehjLQ57&sni=z.wqxyxurkt.xyz#🇬🇧 GB 03 L1
+hy2://u371u0y9gjezxOmDxr%2Fimw%3D%3D@35.176.190.65:12779?security=tls&obfs=salamander&obfs-password=e8C3bT0_Ng0v&sni=z.wqxyxurkt.xyz#🇬🇧 GB 04 L2
+hy2://lFBBrJtrvM2f7Szu0Cp6oA%3D%3D@54.199.26.131:12637?security=tls&obfs=salamander&obfs-password=1SMKCgG4tZye&sni=9.wscnmfsg.xyz#🇯🇵 JP 01 L1
+hy2://eFk26PeiFTV4OxnjZ17Aww%3D%3D@3.112.4.140:12380?security=tls&obfs=salamander&obfs-password=PAwddILFFauX&sni=8.wscnmfsg.xyz#🇯🇵 JP 02 L1
+hy2://QCZmu05pG9HJFH0Wu6O0Dg%3D%3D@3.112.191.77:12165?security=tls&obfs=salamander&obfs-password=-7mtL9c000Zb&sni=7.wscnmfsg.xyz#🇯🇵 JP 03 L0
+hy2://lNpQrrezkNjU1AcR5ZM6vA%3D%3D@43.203.242.157:12185?security=tls&obfs=salamander&obfs-password=5UfltMjxUHCT&sni=7.wscnmfsg.xyz#🇰🇷 KR 01 L0
+hy2://gGtPJpSYCuUWd8eYodMiMQ%3D%3D@3.35.48.231:12736?security=tls&obfs=salamander&obfs-password=uANvp58CkoFA&sni=7.wscnmfsg.xyz#🇰🇷 KR 02 L0
+hy2://SYye95j1zPu1AFne7eSAOg%3D%3D@51.15.109.220:12232?security=tls&obfs=salamander&obfs-password=RvYrQNb6l0na&sni=8.wscnmfsg.xyz#🇳🇱 NL 01 L1 X
+hy2://Dy23e817Ptx0Tg1jX3JKoA%3D%3D@51.15.110.239:12965?security=tls&obfs=salamander&obfs-password=lUvAwsdDliJO&sni=9.wscnmfsg.xyz#🇳🇱 NL 02 L2 X
+hy2://%2BTvOOKB5DuYHiKrSOffUVA%3D%3D@151.115.20.40:12961?security=tls&obfs=salamander&obfs-password=GIABakKsjlAr&sni=x.wqxyxurkt.xyz#🇵🇱 PL 01 L1
+hy2://TbehQIohYBYC%2Bw%2BTXg3BiQ%3D%3D@151.115.38.10:12148?security=tls&obfs=salamander&obfs-password=0V45qXDSkyM8&sni=x.wqxyxurkt.xyz#🇵🇱 PL 02 L1
+hy2://9B3a3aqIMCEgru0Ke%2BF83Q%3D%3D@151.115.50.174:12330?security=tls&obfs=salamander&obfs-password=LGyGkhfQzOn_&sni=z.wqxyxurkt.xyz#🇵🇱 PL 03 L2
+hy2://7gkOlt8eFLxZhuqWDKu7sQ%3D%3D@151.115.59.244:12226?security=tls&obfs=salamander&obfs-password=vpq7WKAZUVNp&sni=z.wqxyxurkt.xyz#🇵🇱 PL 04 L2
+hy2://iY6XMH50fMfP%2BrzZEt7e0w%3D%3D@151.115.58.68:12112?security=tls&obfs=salamander&obfs-password=Sd3Pi5wZofOS&sni=x.wqxyxurkt.xyz#🇵🇱 PL 05 L1
+hy2://BkiRTF1%2FO1dZbDKoze64Ow%3D%3D@54.251.146.111:12272?security=tls&obfs=salamander&obfs-password=a2WQFLstBKg5&sni=8.wscnmfsg.xyz#🇸🇬 SG 01 L1
+hy2://14IlmYJwswXIP9ie30OG9w%3D%3D@18.141.224.170:12849?security=tls&obfs=salamander&obfs-password=_lxO20B41ndU&sni=8.wscnmfsg.xyz#🇸🇬 SG 02 L1
+hy2://62hjOmKhy6K3knB%2Bz5WUPA%3D%3D@18.143.78.218:12054?security=tls&obfs=salamander&obfs-password=ydgSB6a-Sx_K&sni=9.wscnmfsg.xyz#🇸🇬 SG 03 L2
+hy2://0tlnVtWvbuHYyl1ZBOS47g%3D%3D@3.87.254.111:12093?security=tls&obfs=salamander&obfs-password=D6aDaRFc3eIm&sni=7.wscnmfsg.xyz#🇺🇸 US 01 L2
+hy2://xQ1WD%2BxbtAgzys0meCFRWA%3D%3D@18.118.93.209:12169?security=tls&obfs=salamander&obfs-password=l5tnoq3-0uh2&sni=9.wscnmfsg.xyz#🇺🇸 US 02 L1
+hy2://9PyfKE%2BT7vEs3yLMG4t3rA%3D%3D@3.137.165.120:12926?security=tls&obfs=salamander&obfs-password=sfMi7g5GgLxs&sni=7.wscnmfsg.xyz#🇺🇸 US 03 L1
+hy2://3mfT4lOxSaeTetoNU%2BSi2Q%3D%3D@54.90.141.252:12094?security=tls&obfs=salamander&obfs-password=gzmmNxD-Yst8&sni=8.wscnmfsg.xyz#🇺🇸 US 04 L1
+hy2://uZJPaoWvtIOQjfGgfLH%2FcQ%3D%3D@34.226.216.246:12627?security=tls&obfs=salamander&obfs-password=Yz1QKS8Og2MO&sni=7.wscnmfsg.xyz#🇺🇸 US 05 L2
+hy2://CIYUjKT08Ne9r5JuIwU2%2Fg%3D%3D@35.165.127.177:12833?security=tls&obfs=salamander&obfs-password=yEQH5Sxkz-L8&sni=8.wscnmfsg.xyz#🇺🇸 US 06 L1
+hy2://qthSF22lCwFaQ1KWGEHxfg%3D%3D@34.204.93.82:12339?security=tls&obfs=salamander&obfs-password=uXnmXp9lyhcO&sni=z.wqxyxurkt.xyz#🇺🇸 US 10 L1
+hy2://NcR2Z57dSn3iUwLmuuAlIw%3D%3D@44.244.38.89:12348?security=tls&obfs=salamander&obfs-password=dRpbz1RBjYJw&sni=z.wqxyxurkt.xyz#🇺🇸 US 11 L2
+hy2://jDCSQEpqfAHQlcm3seQXPg%3D%3D@54.200.177.244:12061?security=tls&obfs=salamander&obfs-password=fzo27QH6TlhS&sni=z.wqxyxurkt.xyz#🇺🇸 US 12 L2
